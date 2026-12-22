@@ -5,13 +5,13 @@
   "type": "module",
   "license": "MIT",
   "author": "Petr Netupskii",
-  "homepage": "https://github.com/Petyok/omp-artifacts#readme",
+  "homepage": "https://github.com/petruhonk/omp-artifacts#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Petyok/omp-artifacts.git"
+    "url": "git+https://github.com/petruhonk/omp-artifacts.git"
   },
   "bugs": {
-    "url": "https://github.com/Petyok/omp-artifacts/issues"
+    "url": "https://github.com/petruhonk/omp-artifacts/issues"
   },
   "keywords": [
     "omp",

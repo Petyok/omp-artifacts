@@ -1,7 +1,7 @@
 # omp-artifacts
 
 [![npm downloads](https://img.shields.io/npm/d18m/omp-artifacts?label=npm%20downloads)](https://www.npmjs.com/package/omp-artifacts)
-[![git clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Petyok/omp-artifacts/badges/clones.json)](https://github.com/Petyok/omp-artifacts)
+[![git clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/petruhonk/omp-artifacts/badges/clones.json)](https://github.com/petruhonk/omp-artifacts)
 
 Artifacts inside [oh-my-pi](https://github.com/can1357/oh-my-pi) (`omp`). The agent hands you a report, a
 plan or a mockup; a card appears above the prompt; you read it right in the terminal, scrolling with the
@@ -136,7 +136,7 @@ Everything but HTML and URLs gets a small header with the file name, folder, siz
 ## Develop
 
 ```sh
-git clone https://github.com/Petyok/omp-artifacts
+git clone https://github.com/petruhonk/omp-artifacts
 omp install ./omp-artifacts   # links the checkout; edits apply on the next omp start
 bun test
 ```
